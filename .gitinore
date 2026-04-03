@@ -1,0 +1,4 @@
+node_modules
+session_wa
+.npm
+package-lock.json
